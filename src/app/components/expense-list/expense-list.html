@@ -1,0 +1,8 @@
+<div class="container mt-4">
+  <h2 class="text-center">All Expenses</h2>
+</div>
+<div>
+  @for (item of expenseList(); track item.id) {
+    <app-expense-item [expense]="item"></app-expense-item>
+  }
+</div>
